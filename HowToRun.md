@@ -59,6 +59,7 @@ XXXXXXXXXXXXXXX
 
 This is a sample output:
 
+```
  Reading the input file:
 -facet angle = 30
 -faced distance= 0.2
@@ -80,3 +81,4 @@ Error opening electrode file: No such file or directory
  Optimising:
  Saving the mesh into matlab file...
  ALL DONE, press any key! :)
+```
