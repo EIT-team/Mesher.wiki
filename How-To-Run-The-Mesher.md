@@ -11,6 +11,8 @@ sudo apt-add-repository  "deb http://debian.cgal.org jessie main"
 sudo apt-get update
 ```
 
+ See [here](http://www.cgal.org/FAQ.html#debian_packages) for more information.
+
  Once this is done, you should be able to install the latest version by doing: 
  ```
 sudo apt-get install -y libcgal-dev 
