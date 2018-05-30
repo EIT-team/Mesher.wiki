@@ -28,7 +28,7 @@ _planar_xyz_ - axis to refine along (0 = x, 1 = y, 2 = z)
 
 _elements_with_fine_sizing_field_percentage_  - the first _x%_ of elements will be given the fine refinement. e.g. if this is set to 10, then the first 10% of elements will have the fine cell size.
 
-_height_ - The distance over which the gradient acts, after the edge of the elements_with_fine_sizing_field_percentage region. If height is set to 5, then there will be a area of 5mm over which the cell size will linearly increase from the fine cell size, to the coarse.
+_height_ - The distance over which the gradient acts, after the edge of the _elements_with_fine_sizing_field_percentage_ region. If height is set to 5, then there will be a area of 5mm over which the cell size will linearly increase from the fine cell size, to the coarse.
 
 ### Spherical refinement
 
